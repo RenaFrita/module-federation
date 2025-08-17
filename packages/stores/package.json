@@ -1,0 +1,13 @@
+{
+  "name": "@test/stores",
+  "version": "0.0.1",
+  "private": true,
+  "main": "index.ts",
+  "module": "index.ts",
+  "exports": {
+    ".": {
+      "import": "./index.ts",
+      "require": "./index.ts"
+    }
+  }
+}
